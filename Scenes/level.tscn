@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://pnewxw0445l0"]
 
-[ext_resource type="PackedScene" uid="uid://bqxg435sjxs56" path="res://Scenes/ui.tscn" id="1_u52ul"]
+[ext_resource type="Script" uid="uid://bdxk8ml3vl3ol" path="res://Scenes/level.gd" id="1_k5f4k"]
+[ext_resource type="PackedScene" uid="uid://bqxg435sjxs56" path="res://Scenes/ui.tscn" id="2_6phgx"]
 
 [node name="Level" type="Node2D" unique_id=798922227]
+script = ExtResource("1_k5f4k")
 
 [node name="UICanvas" type="CanvasLayer" parent="." unique_id=955454764]
+layer = -1
 
-[node name="UI" parent="UICanvas" unique_id=845305810 instance=ExtResource("1_u52ul")]
+[node name="UI" parent="UICanvas" unique_id=845305810 instance=ExtResource("2_6phgx")]
+metadata/_edit_lock_ = true
+
+[node name="Bricks" type="Node2D" parent="." unique_id=129740255]
