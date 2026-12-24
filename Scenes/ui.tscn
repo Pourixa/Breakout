@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bqxg435sjxs56"]
+
+[node name="UI" type="Control" unique_id=845305810]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1841994936]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=116641358]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -503.5
+offset_right = 503.5
+offset_bottom = 53.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1110011771]
+layout_mode = 2
+theme_override_constants/separation = 103
+alignment = 1
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer" unique_id=723256632]
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "SCORE : 0 "
+
+[node name="Label2" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1239893708]
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "LIVES LEFT : 3"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1106924456]
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "HIGHEST SCORE: 100"
+horizontal_alignment = 2
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1793452743]
+points = PackedVector2Array(0, 58, 411.8067, 58, 1152, 58)
