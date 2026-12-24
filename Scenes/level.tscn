@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bdxk8ml3vl3ol" path="res://Scenes/level.gd" id="1_k5f4k"]
 [ext_resource type="PackedScene" uid="uid://bqxg435sjxs56" path="res://Scenes/ui.tscn" id="2_6phgx"]
 [ext_resource type="PackedScene" uid="uid://dt8ob1neepi26" path="res://Scenes/platform.tscn" id="3_6phgx"]
-[ext_resource type="PackedScene" uid="uid://bkgsgplmdrdk4" path="res://Scenes/ball.tscn" id="4_81xng"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6phgx"]
 size = Vector2(0, 585)
@@ -39,5 +38,4 @@ shape = SubResource("RectangleShape2D_6phgx")
 position = Vector2(576, 63)
 shape = SubResource("RectangleShape2D_81xng")
 
-[node name="Ball" parent="." unique_id=1176071352 instance=ExtResource("4_81xng")]
-position = Vector2(539, 421)
+[connection signal="ballOut" from="." to="UICanvas/UI" method="_on_level_ball_out"]

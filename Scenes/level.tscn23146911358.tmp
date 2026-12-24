@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://pnewxw0445l0"]
+
+[ext_resource type="Script" uid="uid://bdxk8ml3vl3ol" path="res://Scenes/level.gd" id="1_k5f4k"]
+[ext_resource type="PackedScene" uid="uid://bqxg435sjxs56" path="res://Scenes/ui.tscn" id="2_6phgx"]
+[ext_resource type="PackedScene" uid="uid://dt8ob1neepi26" path="res://Scenes/platform.tscn" id="3_6phgx"]
+[ext_resource type="PackedScene" uid="uid://bkgsgplmdrdk4" path="res://Scenes/ball.tscn" id="4_81xng"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6phgx"]
+size = Vector2(0, 585)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_81xng"]
+size = Vector2(1152, 0)
+
+[node name="Level" type="Node2D" unique_id=798922227]
+script = ExtResource("1_k5f4k")
+
+[node name="UICanvas" type="CanvasLayer" parent="." unique_id=955454764]
+layer = -1
+
+[node name="UI" parent="UICanvas" unique_id=845305810 instance=ExtResource("2_6phgx")]
+metadata/_edit_lock_ = true
+
+[node name="Bricks" type="Node2D" parent="." unique_id=129740255]
+
+[node name="Platform" parent="." unique_id=1720348482 instance=ExtResource("3_6phgx")]
+position = Vector2(546, 589)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1089700563]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=392423860]
+position = Vector2(0, 355.5)
+shape = SubResource("RectangleShape2D_6phgx")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2039411612]
+position = Vector2(1152, 355.5)
+shape = SubResource("RectangleShape2D_6phgx")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=920084502]
+position = Vector2(576, 63)
+shape = SubResource("RectangleShape2D_81xng")
+
+[node name="Ball" parent="." unique_id=1176071352 instance=ExtResource("4_81xng")]
+position = Vector2(539, 421)
