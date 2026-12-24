@@ -1,5 +1,5 @@
 extends Node2D
-
+class_name Brick
 @export var color:= Color.BLUE
 
 # Called when the node enters the scene tree for the first time.
