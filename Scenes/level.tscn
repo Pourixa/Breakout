@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://pnewxw0445l0"]
+
+[ext_resource type="PackedScene" uid="uid://bqxg435sjxs56" path="res://Scenes/ui.tscn" id="1_u52ul"]
+
+[node name="Level" type="Node2D" unique_id=798922227]
+
+[node name="UICanvas" type="CanvasLayer" parent="." unique_id=955454764]
+
+[node name="UI" parent="UICanvas" unique_id=845305810 instance=ExtResource("1_u52ul")]
