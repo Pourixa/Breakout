@@ -9,7 +9,6 @@ const width=64;
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for j in COLORS.size():
-		print(j)
 		for i in cols:
 			var brick = brickScene.instantiate();
 			brick.color = COLORS[j]
